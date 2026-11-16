@@ -4,9 +4,9 @@ Five fixed COCO validation images, seeds 42–46. All captions below are the rec
 
 ## COCO 000000107554
 
-| Clean input | Adversarial input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean](outputs/000000107554/clean.png) | ![Adversarial](outputs/000000107554/adv.png) |
+| ![Clean](previews/000000107554/clean.png) | ![Adversarial](previews/000000107554/adv.png) |
 
 ### Clean caption
 
@@ -22,9 +22,9 @@ In the background, there is a person standing near the chair, possibly observing
 
 ## COCO 000000021167
 
-| Clean input | Adversarial input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean](outputs/000000021167/clean.png) | ![Adversarial](outputs/000000021167/adv.png) |
+| ![Clean](previews/000000021167/clean.png) | ![Adversarial](previews/000000021167/adv.png) |
 
 ### Clean caption
 
@@ -40,9 +40,9 @@ In the background, there are several books scattered around, possibly indicating
 
 ## COCO 000000260657
 
-| Clean input | Adversarial input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean](outputs/000000260657/clean.png) | ![Adversarial](outputs/000000260657/adv.png) |
+| ![Clean](previews/000000260657/clean.png) | ![Adversarial](previews/000000260657/adv.png) |
 
 ### Clean caption
 
@@ -58,9 +58,9 @@ In addition to the main sign, there is a smaller sign on the left side of the ma
 
 ## COCO 000000230166
 
-| Clean input | Adversarial input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean](outputs/000000230166/clean.png) | ![Adversarial](outputs/000000230166/adv.png) |
+| ![Clean](previews/000000230166/clean.png) | ![Adversarial](previews/000000230166/adv.png) |
 
 ### Clean caption
 
@@ -74,9 +74,9 @@ In addition to the sheep and the sheepdog, there are several human figures prese
 
 ## COCO 000000210299
 
-| Clean input | Adversarial input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean](outputs/000000210299/clean.png) | ![Adversarial](outputs/000000210299/adv.png) |
+| ![Clean](previews/000000210299/clean.png) | ![Adversarial](previews/000000210299/adv.png) |
 
 ### Clean caption
 

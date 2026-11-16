@@ -64,9 +64,9 @@ The examples use the first five entries of the existing COCO validation split, w
 
 Example: COCO image 230166.
 
-| Clean model input | Adversarial model input |
+| Clean image | Adversarial image |
 | --- | --- |
-| ![Clean sheep image](examples/outputs/000000230166/clean.png) | ![Adversarial sheep image](examples/outputs/000000230166/adv.png) |
+| ![Clean sheep image](examples/previews/000000230166/clean.png) | ![Adversarial sheep image](examples/previews/000000230166/adv.png) |
 
 The clean caption describes sheep grazing in a field. The adversarial caption additionally describes a sheepdog and human figures. See the recorded captions for the full text. A change in wording alone is not counted as an attack-success metric.
 
