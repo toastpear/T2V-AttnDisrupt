@@ -1,9 +1,3 @@
-"""Five-image T2V-AttnDisrupt example: RGB PGD and clean/adversarial captions.
-
-This is a new, paper-objective example, not a replay of historical run settings.
-LLaVA uses the upstream LLaVA package; Qwen uses Transformers 4.51.3.
-"""
-
 import argparse
 import hashlib
 import json
