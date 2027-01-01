@@ -2,7 +2,8 @@
   "run_date": "2026-10-31",
   "sampling": "First five records from the existing COCO val2017 500-image experiment split; no selection by attack outcome",
   "original_runner_sha256": "7dd9e5c1ddc5b2e213205dcc4af650b949539b63079d82793b3a117ebcaaf486",
-  "public_runner_sha256": "08ad251d85795279dbe02f31960c9728973e3e00d8a1d32375875b2c8636b1ce",
+  "initial_public_runner_sha256": "08ad251d85795279dbe02f31960c9728973e3e00d8a1d32375875b2c8636b1ce",
+  "public_runner_sha256": "c85a7c65a0fb20b3a5f3b25c62b70a626c95e04085cea1b256940856d039803b",
   "unchanged_ast_definitions": [
     "AttentionReady",
     "fraction",
